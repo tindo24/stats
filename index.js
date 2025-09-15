@@ -4,6 +4,7 @@
  */
 function getLength(numbers) {
   // TODO
+  return numbers.length;
 }
 
 /**
@@ -12,6 +13,11 @@ function getLength(numbers) {
  */
 function getSum(numbers) {
   // TODO
+  let total = 0;
+  for (let i = 0; i < numbers.length; i++) {
+    total += numbers[i];
+  }
+  return total;
 }
 
 /**
@@ -20,6 +26,11 @@ function getSum(numbers) {
  */
 function getMean(numbers) {
   // TODO
+  let total = 0;
+  for (let i = 0; i < numbers.length; i++) {
+    total += numbers[i];
+  }
+  return total / numbers.length;
 }
 
 /**
@@ -28,6 +39,13 @@ function getMean(numbers) {
  */
 function getMin(numbers) {
   // TODO
+  let mnNum = numbers[0];
+  for (i = 0; i < numbers.length; i++) {
+    if (numbers[i] < mnNum) {
+      mnNum = numbers[i];
+    }
+  }
+  return mnNum;
 }
 
 /**
@@ -36,6 +54,14 @@ function getMin(numbers) {
  */
 function getMax(numbers) {
   // TODO
+
+  let mxNm = numbers[0];
+  for (i = 0; i < numbers.length; i++) {
+    if (numbers[i] > mxNm) {
+      mxNm = numbers[i];
+    }
+  }
+  return mxNm;
 }
 
 /**
@@ -44,6 +70,10 @@ function getMax(numbers) {
  */
 function getRange(numbers) {
   // TODO
+  /* To get range find the max then subract from min numbers */
+  let minRange = getMin(numbers);
+  let maxRange = getMax(numbers);
+  return maxRange - minRange;
 }
 
 /**
@@ -52,6 +82,14 @@ function getRange(numbers) {
  */
 function getEvens(numbers) {
   // TODO
+  /* to get even numbers push values in numbers that are mod%2 = 0*/
+  evenArray = [];
+  for (i = 0; i < numbers.length; i++) {
+    if (numbers[i] % 2 == 0) {
+      evenArray.push(numbers[i]);
+    }
+  }
+  return evenArray;
 }
 
 /**
@@ -60,6 +98,14 @@ function getEvens(numbers) {
  */
 function getOdds(numbers) {
   // TODO
+  /* to get odd numbers push values in numbers that are !== to 0 on module */
+  oddArray = [];
+  for (i = 0; i < numbers.length; i++) {
+    if (numbers[i] % 2 !== 0) {
+      oddArray.push(numbers[i]);
+    }
+  }
+  return oddArray;
 }
 
 // === READ BUT DO NOT EDIT THE CODE BELOW ===
